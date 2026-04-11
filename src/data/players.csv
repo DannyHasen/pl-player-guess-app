@@ -1,0 +1,208 @@
+Playername,Country,Team,Position,Shirtnumber,Age
+Aaron Ramsdale, England, Arsenal, Goalkeeper, 1, 26
+Ben White, England, Arsenal, Defender, 4, 26
+William Saliba, France, Arsenal, Defender, 2, 23
+Gabriel Magalhaes, Brazil, Arsenal, Defender, 6, 26
+Oleksandr Zinchenko, Ukraine, Arsenal, Defender, 35, 27
+Declan Rice, England, Arsenal, Midfielder, 41, 25
+Martin Odegaard, Norway, Arsenal, Midfielder, 8, 25
+Kai Havertz, Germany, Arsenal, Midfielder, 29, 25
+Bukayo Saka, England, Arsenal, Forward, 7, 23
+Gabriel Martinelli, Brazil, Arsenal, Forward, 11, 23
+Gabriel Jesus, Brazil, Arsenal, Forward, 9, 27
+Emiliano Martinez, Argentina, Aston Villa, Goalkeeper, 1, 32
+Matty Cash, Poland, Aston Villa, Defender, 2, 27
+Ezri Konsa, England, Aston Villa, Defender, 4, 26
+Tyrone Mings, England, Aston Villa, Defender, 5, 31
+Lucas Digne, France, Aston Villa, Defender, 27, 31
+Boubacar Kamara, France, Aston Villa, Midfielder, 44, 24
+Douglas Luiz, Brazil, Aston Villa, Midfielder, 6, 26
+Leon Bailey, Jamaica, Aston Villa, Forward, 31, 27
+John McGinn, Scotland, Aston Villa, Midfielder, 7, 30
+Moussa Diaby, France, Aston Villa, Forward, 19, 25
+Ollie Watkins, England, Aston Villa, Forward, 11, 28
+Neto, Brazil, Bournemouth, Goalkeeper, 1, 34
+Adam Smith, England, Bournemouth, Defender, 15, 33
+Senesi, Argentina, Bournemouth, Defender, 4, 27
+Illia Zabarnyi, Ukraine, Bournemouth, Defender, 25, 21
+Milos Kerkez, Hungary, Bournemouth, Defender, 3, 20
+Ryan Christie, Scotland, Bournemouth, Midfielder, 10, 29
+Alex Scott, England, Bournemouth, Midfielder, 8, 20
+Marcus Tavernier, England, Bournemouth, Midfielder, 16, 25
+Justin Kluivert, Netherlands, Bournemouth, Forward, 21, 25
+Luis Sinisterra, Colombia, Bournemouth, Forward, 11, 25
+Antoine Semenyo, Ghana, Bournemouth, Forward, 24, 24
+Jason Steele, England, Brighton, Goalkeeper, 23, 34
+Joel Veltman, Netherlands, Brighton, Defender, 34, 32
+Jan Paul van Hecke, Netherlands, Brighton, Defender, 29, 23
+Lewis Dunk, England, Brighton, Defender, 5, 32
+Valentin Barco, Argentina, Brighton, Defender, 21, 20
+Mats Wieffer, Netherlands, Brighton, Midfielder, 20, 24
+James Milner, England, Brighton, Midfielder, 7, 38
+Yankuba Minteh, Gambia, Brighton, Forward, 27, 19
+Joao Pedro, Brazil, Brighton, Forward, 9, 22
+Kaoru Mitoma, Japan, Brighton, Forward, 22, 27
+Danny Welbeck, England, Brighton, Forward, 18, 33
+Mark Flekken, Netherlands, Brentford, Goalkeeper, 1, 30
+Mads Roerslev, Denmark, Brentford, Defender, 30, 24
+Ethan Pinnock, Jamaica, Brentford, Defender, 5, 30
+Nathan Collins, Ireland, Brentford, Defender, 22, 23
+Kristoffer Ajer, Norway, Brentford, Defender, 3, 25
+Christian Norgaard, Denmark, Brentford, Midfielder, 6, 30
+Mathias Jensen, Denmark, Brentford, Midfielder, 8, 28
+Vitaly Janelt, Germany, Brentford, Midfielder, 26, 26
+Bryan Mbeumo, Cameroon, Brentford, Forward, 19, 24
+Yoane Wissa, DR Congo, Brentford, Forward, 11, 27
+Kevin Schade, Germany, Brentford, Forward, 17, 22
+Robert Sanchez, Spain, Chelsea, Goalkeeper, 1, 26
+Malo Gusto, France, Chelsea, Defender, 27, 20
+Wesley Fofana, France, Chelsea, Defender, 33, 23
+Levi Colwill, England, Chelsea, Defender, 26, 21
+Marc Cucurella, Spain, Chelsea, Defender, 3, 25
+Enzo Fernandez, Argentina, Chelsea, Midfielder, 8, 23
+Romeo Lavia, Belgium, Chelsea, Midfielder, 45, 20
+Moises Caicedo, Ecuador, Chelsea, Midfielder, 25, 22
+Cole Palmer, England, Chelsea, Forward, 20, 21
+Christopher Nkunku, France, Chelsea, Forward, 18, 26
+Raheem Sterling, England, Chelsea, Forward, 7, 29
+Dean Henderson, England, Crystal Palace, Goalkeeper, 1, 27
+Marc Guehi, England, Crystal Palace, Defender, 6, 23
+Joachim Andersen, Denmark, Crystal Palace, Defender, 4, 28
+Chris Richards, USA, Crystal Palace, Defender, 26, 24
+Daniel Munoz, Colombia, Crystal Palace, Defender, 22, 27
+Jefferson Lerma, Colombia, Crystal Palace, Midfielder, 8, 29
+Adam Wharton, England, Crystal Palace, Midfielder, 18, 19
+Tyrick Mitchell, England, Crystal Palace, Defender, 3, 24
+Daichi Kamada, Japan, Crystal Palace, Forward, 15, 28
+Eberechi Eze, England, Crystal Palace, Forward, 10, 26
+Odsonne Edouard, France, Crystal Palace, Forward, 22, 26
+Jordan Pickford, England, Everton, Goalkeeper, 1, 30
+Ashley Young, England, Everton, Defender, 18, 39
+James Tarkowski, England, Everton, Defender, 5, 31
+Jake O'Brien, Ireland, Everton, Defender, 31, 23
+Vitaliy Mykolenko, Ukraine, Everton, Defender, 19, 24
+Idrissa Gueye, Senegal, Everton, Midfielder, 27, 34
+Tim Iroegbunam, England, Everton, Midfielder, 8, 20
+Abdoulaye Doucoure, Mali, Everton, Midfielder, 16, 31
+Jack Harrison, England, Everton, Forward, 11, 27
+Dominic Calvert-Lewin, England, Everton, Forward, 9, 26
+Dwight McNeil, England, Everton, Forward, 7, 24
+Bernd Leno, Germany, Fulham, Goalkeeper, 1, 32
+Kenny Tete, Netherlands, Fulham, Defender, 2, 29
+Issa Diop, France, Fulham, Defender, 3, 27
+Tim Ream, USA, Fulham, Defender, 4, 37
+Antonee Robinson, USA, Fulham, Defender, 5, 26
+João Palhinha, Portugal, Fulham, Midfielder, 6, 29
+Andreas Pereira, Brazil, Fulham, Midfielder, 7, 28
+Harrison Reed, England, Fulham, Midfielder, 8, 29
+Bobby De Cordova-Reid, Jamaica, Fulham, Forward, 9, 32
+Harry Wilson, Wales, Fulham, Forward, 10, 27
+Raul Jimenez, Mexico, Fulham, Forward, 11, 33
+Alisson Becker, Brazil, Liverpool, Goalkeeper, 1, 31
+Trent Alexander-Arnold, England, Liverpool, Defender, 2, 25
+Virgil van Dijk, Netherlands, Liverpool, Defender, 3, 32
+Ibrahima Konaté, France, Liverpool, Defender, 4, 25
+Andrew Robertson, Scotland, Liverpool, Defender, 5, 30
+Alexis Mac Allister, Argentina, Liverpool, Midfielder, 6, 25
+Dominik Szoboszlai, Hungary, Liverpool, Midfielder, 7, 24
+Curtis Jones, England, Liverpool, Midfielder, 8, 23
+Mohamed Salah, Egypt, Liverpool, Forward, 9, 32
+Diogo Jota, Portugal, Liverpool, Forward, 10, 28
+Luis Díaz, Colombia, Liverpool, Forward, 11, 27
+Ederson, Brazil, Manchester City, Goalkeeper, 1, 30
+Kyle Walker, England, Manchester City, Defender, 2, 34
+Rúben Dias, Portugal, Manchester City, Defender, 3, 27
+John Stones, England, Manchester City, Defender, 4, 29
+Josko Gvardiol, Croatia, Manchester City, Defender, 5, 22
+Rodri, Spain, Manchester City, Midfielder, 6, 27
+Bernardo Silva, Portugal, Manchester City, Midfielder, 7, 29
+Phil Foden, England, Manchester City, Midfielder, 8, 24
+Jack Grealish, England, Manchester City, Forward, 9, 29
+Erling Haaland, Norway, Manchester City, Forward, 10, 24
+Julian Alvarez, Argentina, Manchester City, Forward, 11, 24
+Andre Onana, Cameroon, Manchester United, Goalkeeper, 1, 28
+Aaron Wan-Bissaka, England, Manchester United, Defender, 2, 26
+Raphael Varane, France, Manchester United, Defender, 3, 31
+Lisandro Martínez, Argentina, Manchester United, Defender, 4, 26
+Luke Shaw, England, Manchester United, Defender, 5, 28
+Casemiro, Brazil, Manchester United, Midfielder, 6, 32
+Bruno Fernandes, Portugal, Manchester United, Midfielder, 7, 29
+Mason Mount, England, Manchester United, Midfielder, 8, 25
+Marcus Rashford, England, Manchester United, Forward, 9, 26
+Antony, Brazil, Manchester United, Forward, 10, 24
+Rasmus Hojlund, Denmark, Manchester United, Forward, 11, 21
+Nick Pope, England, Newcastle United, Goalkeeper, 1, 32
+Kieran Trippier, England, Newcastle United, Defender, 2, 34
+Fabian Schar, Switzerland, Newcastle United, Defender, 3, 32
+Sven Botman, Netherlands, Newcastle United, Defender, 4, 24
+Dan Burn, England, Newcastle United, Defender, 5, 32
+Bruno Guimarães, Brazil, Newcastle United, Midfielder, 6, 26
+Sandro Tonali, Italy, Newcastle United, Midfielder, 7, 23
+Joelinton, Brazil, Newcastle United, Midfielder, 8, 27
+Miguel Almiron, Paraguay, Newcastle United, Forward, 9, 30
+Alexander Isak, Sweden, Newcastle United, Forward, 10, 24
+Anthony Gordon, England, Newcastle United, Forward, 11, 23
+Matt Turner, USA, Nottingham Forest, Goalkeeper, 1, 29
+Serge Aurier, Ivory Coast, Nottingham Forest, Defender, 2, 31
+Joe Worrall, England, Nottingham Forest, Defender, 3, 27
+Scott McKenna, Scotland, Nottingham Forest, Defender, 4, 27
+Ola Aina, Nigeria, Nottingham Forest, Defender, 5, 27
+Cheikhou Kouyaté, Senegal, Nottingham Forest, Midfielder, 6, 34
+Ibrahim Sangaré, Ivory Coast, Nottingham Forest, Midfielder, 7, 26
+Danilo, Brazil, Nottingham Forest, Midfielder, 8, 23
+Morgan Gibbs-White, England, Nottingham Forest, Forward, 9, 24
+Taiwo Awoniyi, Nigeria, Nottingham Forest, Forward, 10, 26
+Callum Hudson-Odoi, England, Nottingham Forest, Forward, 11, 23
+José Sá, Portugal, Wolves, Goalkeeper, 1, 31
+Nelson Semedo, Portugal, Wolves, Defender, 2, 30
+Craig Dawson, England, Wolves, Defender, 3, 34
+Max Kilman, England, Wolves, Defender, 4, 26
+Rayan Ait-Nouri, France, Wolves, Defender, 5, 23
+Mario Lemina, Gabon, Wolves, Midfielder, 6, 30
+João Gomes, Brazil, Wolves, Midfielder, 7, 23
+Pedro Neto, Portugal, Wolves, Forward, 8, 24
+Matheus Cunha, Brazil, Wolves, Forward, 9, 25
+Alphonse Areola, France, West Ham, Goalkeeper, 1, 31
+Vladimir Coufal, Czech Republic, West Ham, Defender, 2, 31
+Kurt Zouma, France, West Ham, Defender, 3, 29
+Nayef Aguerd, Morocco, West Ham, Defender, 4, 28
+Emerson Palmieri, Italy, West Ham, Defender, 5, 30
+Edson Alvarez, Mexico, West Ham, Midfielder, 6, 26
+James Ward-Prowse, England, West Ham, Midfielder, 7, 29
+Lucas Paquetá, Brazil, West Ham, Midfielder, 8, 26
+Jarrod Bowen, England, West Ham, Forward, 9, 27
+Michail Antonio, Jamaica, West Ham, Forward, 10, 34
+Said Benrahma, Algeria, West Ham, Forward, 11, 28
+Guglielmo Vicario, Italy, Tottenham, Goalkeeper, 1, 27
+Pedro Porro, Spain, Tottenham, Defender, 2, 25
+Cristian Romero, Argentina, Tottenham, Defender, 3, 26
+Micky van de Ven, Netherlands, Tottenham, Defender, 4, 23
+Destiny Udogie, Italy, Tottenham, Defender, 5, 21
+Pierre-Emile Hojbjerg, Denmark, Tottenham, Midfielder, 6, 29
+Yves Bissouma, Mali, Tottenham, Midfielder, 7, 27
+James Maddison, England, Tottenham, Midfielder, 8, 27
+Heung-min Son, South Korea, Tottenham, Forward, 9, 32
+Richarlison, Brazil, Tottenham, Forward, 10, 27
+Dejan Kulusevski, Sweden, Tottenham, Forward, 11, 24
+Arijanet Muric, Kosovo, Ipswich Town, Goalkeeper, 1, 26
+Harry Clarke, England, Ipswich Town, Defender, 2, 25
+Leif Davis, England, Ipswich Town, Defender, 3, 24
+Luke Woolfenden, England, Ipswich Town, Defender, 6, 25
+Cameron Burgess, Australia, Ipswich Town, Defender, 15, 29
+Sam Morsy, Egypt, Ipswich Town, Midfielder, 5, 32
+Jack Taylor, Ireland, Ipswich Town, Midfielder, 14, 26
+Kalvin Phillips, England, Ipswich Town, Midfielder, 8, 29
+Wes Burns, Wales, Ipswich Town, Forward, 7, 29
+Conor Chaplin, England, Ipswich Town, Forward, 10, 26
+George Hirst, England, Ipswich Town, Forward, 27, 26
+Gavin Bazunu, Ireland, Southampton, Goalkeeper, 31, 26
+Kyle Walker-Peters, England, Southampton, Defender, 2, 27
+Ryan Manning, Ireland, Southampton, Defender, 3, 28
+Jan Bednarek, Poland, Southampton, Defender, 6, 28
+Armel Bella-Kotchap, Germany, Southampton, Defender, 5, 23
+Will Smallbone, Ireland, Southampton, Midfielder, 7, 24
+Joe Aribo, Nigeria, Southampton, Midfielder, 18, 28
+Tyler Dibling, England, Southampton, Midfielder, 22, 18
+Kamaldeen Sulemana, Ghana, Southampton, Midfielder, 10, 22
+Adam Armstrong, England, Southampton, Forward, 9, 27
+Ben Brereton Diaz, England, Southampton, Forward, 11, 25
